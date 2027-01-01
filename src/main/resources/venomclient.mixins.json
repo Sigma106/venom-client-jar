@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "dev.venom.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "PressableWidgetMixin",
+    "SliderWidgetMixin",
+    "ScreenBackgroundMixin",
+    "MinecraftClientMixin",
+    "EntityMixin",
+    "ClientWorldMixin",
+    "EntityRenderDispatcherMixin",
+    "LivingEntityRendererMixin",
+    "InGameHudMixin",
+    "MouseMixin",
+    "LivingEntityAccessor"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}
